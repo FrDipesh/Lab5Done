@@ -4,25 +4,24 @@ public class Task3 {
     public static void main(String[] args) {
         Scanner scan = new Scanner(System.in);
 
-        String D;
-        String R;
-        String I;
+        String userPick;
 
         System.out.println("Enter your party, D for Democrat, R for Republican, I for Independent: ");
         if (scan.hasNextLine()) {
-            I = scan.nextLine();
-        }
-        System.out.println("Enter your party, D for Democrat, R for Republican, I for Independent: ");
-        if (scan.hasNextLine()) {
-            R = scan.nextLine();
-        }
-        System.out.println("Enter your party, D for Democrat, R for Republican, I for Independent: ");
-        if (scan.hasNextLine()) {
-            I = scan.nextLine();
-        }
-        else {
-            System.out.println("You entered an invalid party. Please enter D, R, or I: ");
-            System.exit(0);
+            userPick = scan.nextLine();
+            if (userPick.equalsIgnoreCase("i")) {
+                System.out.println("You get an Independent Person.");
+                System.exit(0);
+            } else if (userPick.equalsIgnoreCase("r")) {
+                System.out.println("You get a Republican Elephant.");
+                System.exit(0);
+            } else if (userPick.equalsIgnoreCase("d")) {
+                System.out.println("You get a Democratic Donkey.");
+                System.exit(0);
+            } else {
+                System.out.println("Error! Enter [D] for Democrat, [R] for Republican, [I] for Independent: ");
+                System.exit(0);
+            }
         }
     }
 }
